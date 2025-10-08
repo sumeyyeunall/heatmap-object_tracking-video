@@ -1,0 +1,13 @@
+# Sanal ortam klasörü
+venv/
+__pycache__/
+*.pyc
+
+# IDE klasörü
+.idea/
+
+# Model dosyası 
+*.pt
+
+# Upload klasörü 
+uploads/
